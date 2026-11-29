@@ -115,6 +115,53 @@ jobs:
           aws s3 cp --recursive musicforge/build/device-library/zip/ s3://musicforge-bundles/ --content-type application/zip --cache-control "public, max-age=31536000, immutable" --only-show-errors
           echo "Device library copied"
 
+      - name: Install LilyPond for the form files
+        # Cannot fail the run: continue-on-error. The form step never blocks a
+        # catalog push (ruled 2026-11-29); if this download fails, the build
+        # and copy steps below are skipped and the catalog still goes out.
+        id: lilypond
+        continue-on-error: true
+        run: |
+          curl -fsSL https://gitlab.com/lilypond/lilypond/-/releases/v2.26.0/downloads/lilypond-2.26.0-linux-x86_64.tar.gz | tar xz -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lilypond-2.26.0/bin" >> "$GITHUB_PATH"
+
+      - name: Build the form files (bars, chords, words and played order per Core)
+        # Cannot fail the run: continue-on-error (ruled 2026-11-29: the form
+        # step never blocks a catalog push). Runs only when LilyPond installed;
+        # a failed build leaves the copy step below skipped.
+        # A slow build must not hold the catalog upload: past 20 minutes the
+        # step times out, which counts as failed, so continue-on-error applies.
+        id: forms
+        if: steps.lilypond.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 20
+        run: |
+          cd musicforge
+          python tools/build_core_forms.py --db catalog.db --repo lilypond-data --out build/core-forms
+
+      - name: Keep the form files report (an artifact of this run)
+        # Cannot fail or hold the run: continue-on-error and a five-minute
+        # limit. Runs whenever the build ran, also when it failed, since the
+        # report says why; a missing report is not an error.
+        if: always() && steps.forms.outcome != 'skipped'
+        continue-on-error: true
+        timeout-minutes: 5
+        uses: actions/upload-artifact@v7
+        with:
+          name: core-forms-report-${{ github.run_attempt }}
+          path: musicforge/build/core-forms/report.json
+          if-no-files-found: ignore
+
+      - name: Copy the form files to S3
+        # Cannot fail the run: continue-on-error (ruled 2026-11-29: the form
+        # step never blocks a catalog push). Runs only when the build
+        # succeeded. Files are named by the Core's hash and never change.
+        if: steps.forms.outcome == 'success'
+        continue-on-error: true
+        run: |
+          aws s3 cp --recursive musicforge/build/core-forms/json/ s3://musicforge-bundles/ --content-type application/json --cache-control "public, max-age=31536000, immutable" --only-show-errors
+          echo "Form files copied"
+
       - name: Upload the chart id map
         # Before catalog.db, on purpose: if the catalog upload then fails, S3
         # holds a map with a few extra append-only ids no catalog serves yet
