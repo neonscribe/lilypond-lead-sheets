@@ -39,7 +39,7 @@ PDF collections of songs are created using an extremely simple `.book` format, e
 
 The `.book` format is just a plain text file with the title of the book on the first line and a sequence of alternating bookmark text and individual LilyPond file names, separated by blank lines.
 
-The Python script `Scripts/book_dir_to_pdf.py` takes the name of a folder and processes all the `.book` files in that folder using `Scripts/lilybook.py`.
+The Python script `Scripts/book_dir_to_pdf.py` takes the name of a folder and processes all the `.book` files in that folder using `Scripts/book_to_ly.py`.
 
 ## Conventions and Output
 
