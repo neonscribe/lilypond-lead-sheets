@@ -13,8 +13,8 @@
 # The copies run after the release, so a failed copy leaves the release up and
 # the app falls back to the file picker. Nothing in this repo is modified.
 #
-# Secrets used: MUSICFORGE_REPO_TOKEN (already present for update-catalog.yml),
-# to check out the private musicforge repo that holds the builder.
+# Secrets used: none. The musicforge repo that holds the builder is public,
+# so its checkout needs no token.
 # No AWS secrets needed - uses OIDC, same role as update-catalog.yml.
 
 name: Publish MusicForge Bundle
@@ -54,7 +54,6 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: nicolovejoy/musicforge
-          token: ${{ secrets.MUSICFORGE_REPO_TOKEN }}
           path: musicforge
 
       - name: Set up Python
