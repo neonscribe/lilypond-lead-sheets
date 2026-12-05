@@ -2,7 +2,7 @@
 
 \include "english.ly"
 
-subtitle = "Alto Voice Key"
+subtitle = "Dinah Washington Key"
 whatKey = f
 whatClef = "lowtreble"
 

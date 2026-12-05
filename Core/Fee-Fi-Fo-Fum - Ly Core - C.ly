@@ -29,7 +29,7 @@ whatKey = #(or whatKey refrainKey)
 
 refrainMelody = \relative f' {
   \time 4/4
-  \key \refrainKey \major
+  %% \key \refrainKey \major
   \clef \whatClef
   \tempoFour "Slow Swing [Wayne Shorter 1964]" 105
 

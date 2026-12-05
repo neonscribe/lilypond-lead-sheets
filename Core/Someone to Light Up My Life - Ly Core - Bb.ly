@@ -104,7 +104,7 @@ refrainMelody = \relative f' {
   \time 4/4
   \key \refrainKey \major
   \clef \whatClef
-  \tempoFour "Medium Bossa [Frank Sinatra & Antonio Carlos Jobim 1969]" 100
+  \tempoFour "Medium Bossa [Frank Sinatra & Antônio Carlos Jobim 1969]" 100
 
   \sectNoBarNoBreak "Intro"
 

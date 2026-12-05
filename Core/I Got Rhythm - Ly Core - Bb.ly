@@ -14,9 +14,9 @@ headerCopyright = "© 1930 Gershwin Publishing Corp."
 
 refrainLyrics = \lyricmode {
 I __ got rhy -- thm, __ I __ got mu -- sic, __
-I __ got my man. __ Who could ask for any -- y -- thing more?
-I __ got dais -- ies __ in __ greeen pas -- tures. __
-I __ got my man. __ Who could ask for any -- y -- thing more?
+I __ got my man. __ Who could ask for an -- y -- thing more?
+I __ got dais -- ies __ in __ green pas -- tures. __
+I __ got my man. __ Who could ask for an -- y -- thing more?
 Old __ Man Troub -- le, __ I __ don't mind him. __
 You __ won't find him __ 'round __ my door.
 I got star -- light, __ I __got sweet dreams, __

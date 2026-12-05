@@ -14,6 +14,28 @@ headerCopyright = "© 1967 Corcovado Music Corp."
 
 bossaRhythm = ##t
 
+refrainLyrics = \lyricmode {
+So close your eyes, for that's a love -- ly way to be. __
+A -- ware __ of things __ your heart a -- lone __ was meant __ to see. __
+The fun -- da -- men -- tal lone -- li -- ness goes __ when -- ev -- er two can dream a dream to -- geth -- er. __
+
+You can't "de -"
+
+_
+
+When I saw you first the time was half past three. __
+When __ your eyes met mine it was e -- ter -- ni -- ty. __
+
+By now we know the wave is on its way to be. __
+Just catch the wave, __ don't be a -- fraid __ of lov -- ing me, __
+The fun -- da -- men -- tal lone -- li -- ness goes __ when -- ev -- er two can dream a dream to -- geth -- er. __
+}
+
+refrainLyricsTwo = \lyricmode {
+_ _ _ ny, don't try to fight the ris -- ing sea. __
+Don't fight __ the moon, __ the stars a -- bove __ and don't fight me, __
+}
+
 refrainChords = \chordmode {
   d2:m9 g2:13 d2:m9 g2:13 d2:m9 g2:13 d2:m9 g2:13
 
@@ -63,7 +85,8 @@ refrainMelody = \relative f' {
   } \volta 2 {
   d1\repeatTie |
   }}}
-  \sect "B"
+
+  \lyricsPageBreak "B" "||" "||-||"
 
   d2 \tuplet 3/2 { c4 bf4 a4 } | g2 \tuplet 3/2 { a4 bf4 d4 } |
   c4. c8 c2~ | c1 |
