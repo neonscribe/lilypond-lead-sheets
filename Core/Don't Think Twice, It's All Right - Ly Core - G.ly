@@ -33,7 +33,7 @@ refrainChords = \chordmode {
   a1:7 a1:7 d1 d1:7
 
   g1 g1 g1:7 g1:7
-  c1 c2 a2:7 a1:7 a1:7
+  c1 c1 a1:7 a1:7
   g1 g1 e1:m c1
   g1 d1:7 g1
   \chordInsideParens{ d1:7 }
