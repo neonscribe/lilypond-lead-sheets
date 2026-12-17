@@ -585,6 +585,10 @@
         "lyricsLanguage": [
             "portuguese",
             "english"
+        ],
+        "alternateChords": [
+            "hlrb",
+            "newreal"
         ]
     }
 },{
@@ -656,6 +660,14 @@
     }
 },{
     "choices": {
+        "alternateChords": [
+            "hlrb",
+            "swiss",
+            "newreal"
+        ]
+    }
+},{
+    "choices": {
         "singerGender": [
             "female",
             "male"
@@ -713,7 +725,13 @@
 },{
     "toggles": [
         "noIntro"
-    ]
+    ],
+    "choices": {
+        "alternateChords": [
+            "hlrb",
+            "hazeltine"
+        ]
+    }
 },{
     "toggles": [
         "noIntro"

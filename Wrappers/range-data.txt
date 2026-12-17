@@ -15955,6 +15955,26 @@ outro
 cis'
 cis''
 
+Monk's Dream - Ly - C Bass for Standard.ly
+refrain
+aes,
+c'
+
+Monk's Dream - Ly - C Standard.ly
+refrain
+aes
+c''
+
+Monk's Dream - Ly - C to A for Eb for Standard.ly
+refrain
+f'
+a''
+
+Monk's Dream - Ly - C to D for Bb for Standard.ly
+refrain
+bes
+d''
+
 Mood Indigo - Ly - Ab Bass for Standard.ly
 refrain
 d
@@ -19417,6 +19437,26 @@ Scrapple From the Apple - Ly - F to G for Bb for Standard.ly
 refrain
 d'
 g''
+
+Secret Agent Man - Ly - Em Bass for Standard.ly
+refrain
+e,
+g
+
+Secret Agent Man - Ly - Em Standard.ly
+refrain
+e'
+g''
+
+Secret Agent Man - Ly - Em to Csm for Eb for Standard.ly
+refrain
+cis'
+e''
+
+Secret Agent Man - Ly - Em to Fsm for Bb for Standard.ly
+refrain
+fis'
+a''
 
 Secret Love - Ly - Ab Alto Voice.ly
 refrain
