@@ -1,5 +1,11 @@
 %% -*- Mode: LilyPond -*-
 
+%{
+
+"Customizer": { "choices": { "alternateChords": [ "hlrb", "swiss", "newreal" ] } }
+
+%}
+
 \version "2.26.0"
 
 songID = "2026-06-01T22:16:43.770181Z"
@@ -12,7 +18,7 @@ headerPoet = ""
 headerComposer = "Herbie Hancock"
 headerCopyright = "© 1965 Hancock Music Inc."
 
-refrainChords = \chordmode {
+refrainSwissJazzChords = \chordmode {
   s4
 
   d1:sus7 d1:sus7 d1:sus7 d1:sus7
@@ -27,6 +33,50 @@ refrainChords = \chordmode {
   d1:sus7 d1:sus7 d1:sus7 d1:sus7
   f1:sus7 f1:sus7 f1:sus7 f1:sus7
 }
+
+refrainHLChords = \chordmode {
+  s4
+
+  a1:m7/d a1:m7/d a1:m7/d a1:m7/d
+  c1:m7/f c1:m7/f c1:m7/f
+
+  c1:m7/f
+
+  c1:m7/f
+
+  bf1:m7/ef bf1:m7/ef bf1:m7/ef bf1:m7/ef
+  af1:m7/df af1:m7/df af1:m7/df af1:m7/df
+  a1:m7/d a1:m7/d a1:m7/d a1:m7/d
+  c1:m7/f c1:m7/f c1:m7/f c1:m7/f
+}
+
+refrainNRChords = \chordmode {
+  s4
+
+  d1:sus9 d1:sus9 d1:sus9 d1:sus9
+  f1:sus9 f1:sus9 f1:sus9
+
+  f1:sus9
+
+  f1:sus9
+
+  ef1:sus9 ef1:sus9 ef1:sus9 ef1:sus9
+  df1:m9.13 df1:m9.13 df1:m9.13 df1:m9.13
+  d1:sus9 d1:sus9 d1:sus9 d1:sus9
+  f1:sus9 f1:sus9 f1:sus9 f1:sus9
+}
+
+alternateChords = #(if (and (defined? 'alternateChords) alternateChords)
+		    alternateChords
+		    "hlrb")
+
+refrainChords = #(let ((v (assoc alternateChords
+			   (list
+			    (cons "newreal" refrainNRChords)
+			    (cons "swis" refrainSwissJazzChords)
+			    (cons "hlrb" refrainHLChords)
+			  ))))
+		  (if v (cdr v) #{ \chordmode { } #}))
 
 refrainKey = c
 

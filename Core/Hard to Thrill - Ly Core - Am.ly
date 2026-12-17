@@ -10,7 +10,7 @@ headerTitle = "Hard to Thrill"
 headerSubtitle = \subtitle
 headerPoet = ""
 headerComposer = "Eric Clapton & John Mayer"
-headerCopyright = "© 2006 Inc."
+headerCopyright = "© 2006 Specific Harm Music"
 
 refrainChords = \chordmode {
   a1:m7 a1:m7 a1:m7 a1:m7
@@ -45,6 +45,49 @@ refrainMelody = \relative f' {
   \xBreak
   \rsq \rsq \rsq \rsq | \rsq \rsq \rsq \rsq | \rsq \rsq \rsq \rsq | \rsq \rsq \rsq \rsq |
   }
+}
+
+afterText =
+\markup {
+  \column
+  \bold
+  {
+   \vspace #2
+   \line { \large { Verse 1 } }
+   \vspace #3
+   \line { \large { Verse 2 } }
+   \vspace #3
+   \line { \large { Guitar Solo } }
+   \vspace #1
+   \line { \large { Verse 3 } }
+   \vspace #3
+   \line { \large { Piano Solo } }
+   \vspace #1
+   \line { \large { Verse 4 } }
+   }
+  \column
+  {
+    \hspace #4
+    }
+  \column
+  {
+   \vspace #2
+   \line { \large { Hard to thrill, nothing really moves me anymore. } }
+   \line { \large { Hard to thrill, nothing really moves me anymore. } }
+   \line { \large { There is nothing you can show me that I haven't seen before. } }
+   \vspace #1
+   \line { \large { I've got time to kill, keeping to myself inside this room. } }
+   \line { \large { Time to kill, keeping to myself inside this room. } }
+   \line { \large { Over forty years of Fridays, you would give up trying, too. } }
+   \vspace #3
+   \line { \large { Hard to thrill, nothing really moves me anymore. } }
+   \line { \large { I'm hard to thrill, nothing really moves me anymore. } }
+   \line { \large { There is nothing you can show me that I haven't seen before. } }
+   \vspace #3
+   \line { \large { Hard to thrill, nothing really moves me anymore. } }
+   \line { \large { Hard to thrill, nothing really moves me anymore. } }
+   \line { \large { There is nothing you can show me that I haven't seen before. } }
+   }
 }
 
 \include "../Include/refrainonly.ily"

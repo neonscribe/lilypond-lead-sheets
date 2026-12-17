@@ -2,9 +2,13 @@
 
 %{
 
-"Customizer": { "choices": { "lyricsLanguage": [ "portuguese", "english" ] } }
+"Customizer": { "choices": { "lyricsLanguage": [ "portuguese", "english" ],
+			     "alternateChords": [ "hlrb", "newreal" ] } }
 
 %}
+
+alternateChords = "newreal"
+lyricsLanguage = "english"
 
 \version "2.26.0"
 
@@ -45,16 +49,16 @@ Ol -- ha, Din -- di, Adivi -- nha, Din -- di. __
 }
 
 refrainLyricsEnglish = \lyricmode {
-Oh, Din -- di, if I on -- ly had words I would say
+Oh, Din -- di, __ if I on -- ly had words I would say
 all the beau -- ti -- ful things that I see when you're with me, Oh, my Din -- di.
-Oh, Din -- di, like the song of the wind in the trees,
+Oh, Din -- di, __ like the song of the wind in the trees,
 that's how my heart is sing -- ing, Din -- di, hap -- py Din -- di,
 when you're with me.
-I love you more each day, yes, I do, yes, I do.
-I'd let you go a -- way if you take me with you,
-Don't you know, Din -- di, I'd be run -- ning and search -- ing for you
+I love you more each day, __ yes, I do, __ yes, I do.
+I'd let you go a -- way __ if you take __ me with you, __
+Don't you know, Din -- di, __ I'd be run -- ning and search -- ing for you
 like a riv -- er that can't find the sea,
-that would be me~_without you, my Din -- di.
+that would be me~_without you, my Din -- di. __
 }
 
 refrainLyrics = #(let ((v (assoc lyricsLanguage
@@ -64,7 +68,7 @@ refrainLyrics = #(let ((v (assoc lyricsLanguage
 			  ))))
 		  (if v (cdr v) #{ \lyricmode { } #}))
 
-refrainChords = \chordmode {
+refrainHLChords = \chordmode {
   ef1:maj7 df1:maj7 ef1:maj7 bf2:m7 ef2:7
   af1:maj7 df1:9.11+ ef1:6 bf1:m7
 
@@ -78,6 +82,33 @@ refrainChords = \chordmode {
   af1:maj7 df1:9.11+ ef1:6
   \chordInsideParens{ bf1:m7 }
 }
+
+refrainNRChords = \chordmode {
+  ef1:maj7 df1:maj7 ef1:maj7 bf2:m7 ef2:7.9-
+  af1:maj7 af1:m7+ ef1:6 bf1:m7
+
+  ef1:maj7 df1:maj7 ef1:maj7 bf2:m7 ef2:7.9-
+  af1:maj7 af1:m7+ ef1:6 a2:m7.5- d2:7
+
+  g1:m ef1:m6 g2:m ef2:m6 g2:m c2:7.9-
+  f1:m df1:m6 f2:m df2:m6 f2:m7 bf2:7.9-
+
+  ef1:maj7 df1:maj7 ef1:maj7 bf2:m7 ef2:7.9-
+  af1:maj7 af1:m7+ ef1:6 \chordInsideParens{ df1:13 }
+}
+
+alternateChords = "newreal"
+
+alternateChords = #(if (and (defined? 'alternateChords) alternateChords)
+		    alternateChords
+		    "hlrb")
+
+refrainChords = #(let ((v (assoc alternateChords
+			   (list
+			    (cons "newreal" refrainNRChords)
+			    (cons "hlrb" refrainHLChords)
+			  ))))
+		  (if v (cdr v) #{ \chordmode { } #}))
 
 refrainKey = ef
 

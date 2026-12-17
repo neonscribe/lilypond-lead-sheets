@@ -36,6 +36,11 @@
 
 {
     "option": "alternateChords",
+    "name": "swiss",
+    "description": "Swiss Jazz Real Book Chords" },
+
+{
+    "option": "alternateChords",
     "name": "ireal",
     "description": "iReal Pro Chords" },
 
