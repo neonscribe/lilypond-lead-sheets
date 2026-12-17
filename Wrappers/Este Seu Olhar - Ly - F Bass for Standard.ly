@@ -6,4 +6,6 @@ subtitle = "Bass for Standard Key"
 whatKey = f,,
 whatClef = "bass"
 
+noChordDiagrams = ##t
+
 \include "../Core/Este Seu Olhar - Ly Core - F.ly"

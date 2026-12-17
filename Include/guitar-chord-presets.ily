@@ -899,6 +899,14 @@
                         #guitar-tuning
                         #"2;x;1;2;1;x;"
 
+\storePredefinedDiagram #default-fret-table \chordmode { f:dim7 }
+                        #guitar-tuning
+                        #"x;x;3;4;3;4;"
+
+\storePredefinedDiagram #default-fret-table \chordmode { es:dim7 }
+                        #guitar-tuning
+                        #"x;x;3;4;3;4;"
+
 \storePredefinedDiagram #default-fret-table \chordmode { gf:dim7 }
                         #guitar-tuning
                         #"2;x;1;2;1;x;"
@@ -911,13 +919,25 @@
                         #guitar-tuning
                         #"5;x;5;6;6;x;"
 
+\storePredefinedDiagram #default-fret-table \chordmode { fs:7.13- }
+                        #guitar-tuning
+                        #"2;x;2;3;3;x;"
+
 \storePredefinedDiagram #default-fret-table \chordmode { f:maj7/a }
                         #guitar-tuning
                         #"5;x;3;5;5;x;"
 
+\storePredefinedDiagram #default-fret-table \chordmode { d:maj7/fs }
+                        #guitar-tuning
+                        #"2;x;o;2;2;x;"
+
 \storePredefinedDiagram #default-fret-table \chordmode { c:7/bf }
                         #guitar-tuning
                         #"6;x;5;5;5;x;"
+
+\storePredefinedDiagram #default-fret-table \chordmode { a:7/g }
+                        #guitar-tuning
+                        #"3;x;2;2;2;x;"
 
 \storePredefinedDiagram #default-fret-table \chordmode { c:7.13- }
                         #guitar-tuning
@@ -927,13 +947,25 @@
                         #guitar-tuning
                         #"3;x;1;3;1;x;"
 
+\storePredefinedDiagram #default-fret-table \chordmode { a:m7/e }
+                        #guitar-tuning
+                        #"o;o;2;o;1;x;"
+
 \storePredefinedDiagram #default-fret-table \chordmode { g:13 }
                         #guitar-tuning
                         #"3;x;3;4;5;x;"
 
+\storePredefinedDiagram #default-fret-table \chordmode { e:13 }
+                        #guitar-tuning
+                        #"o;x;o;1;2;x;"
+
 \storePredefinedDiagram #default-fret-table \chordmode { g:7.13- }
                         #guitar-tuning
                         #"3;x;3;4;4;x;"
+
+\storePredefinedDiagram #default-fret-table \chordmode { e:7.13- }
+                        #guitar-tuning
+                        #"o;x;o;1;1;x;"
 
 \storePredefinedDiagram #default-fret-table \chordmode { ef:7.9+ }
                         #guitar-tuning
