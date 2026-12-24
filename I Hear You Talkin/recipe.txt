@@ -1,0 +1,31 @@
+Download i-hear-you-talkin-cindy-walker.mscz from the musescore.com website.
+
+Open this file in MuseScore 4 on MacOS.
+
+Select "File->Export..." In the dialog, under "Select parts to
+export", uncheck "Main score" and check "Bb with lyrics". Under
+"Export settings" select format MusicXML. Then "Export..." creating
+the file i-hear-you-talkin-cindy-walker.mxl
+
+run "musicxml2ly i-hear-you-talkin-cindy-walker.mxl" to create the
+file i-hear-you-talkin-cindy-walker.ly
+
+Run python ../Scripts/makesheet.py to create the "I Hear You Talkin'" files.
+
+Cut and paste the "%% additional definitions required by the score:"
+section from i-hear-you-talkin-cindy-walker.ly into the Core file.
+
+Take the PartPOneVoiceOne variable definition from
+i-hear-you-talkin-cindy-walker.ly as the value of refrainMelody.
+
+Take the PartPOneVoiceOneChords variable definition from
+i-hear-you-talkin-cindy-walker.ly as the value of refrainChords.
+
+Take the PartPOneVoiceOneLyricsOne variable definition from
+i-hear-you-talkin-cindy-walker.ly as the value of refrainLyrics.
+
+Add \include "nederlands.ly" at the beginning of the core file, after
+the include of lead-sheets.ily. (The musicxml2ly uses the default
+Dutch note names instead of the English names I use.)
+
+Enter the proper values for the headerTitle etc. variables (not found in the MuseScore export).
