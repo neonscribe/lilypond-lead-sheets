@@ -422,6 +422,14 @@ refrain
 d'
 e''
 
+Across the Bridge - Ly - F Bass for Standard.ly
+
+Across the Bridge - Ly - F Standard.ly
+
+Across the Bridge - Ly - F to D for Eb for Standard.ly
+
+Across the Bridge - Ly - F to G for Bb for Standard.ly
+
 Act Naturally - Ly - A Alto Voice.ly
 refrain
 fis
@@ -649,13 +657,30 @@ refrain
 g
 a'
 
+Ain't Nobody Here but Us Chickens - Ly - C Standard.ly
+refrain
+c'
+e''
+
 Ain't Nobody Here but Us Chickens - Ly - F Bass for Standard.ly
+refrain
+f
+a'
 
 Ain't Nobody Here but Us Chickens - Ly - F Standard.ly
+refrain
+f'
+a''
 
 Ain't Nobody Here but Us Chickens - Ly - F to D for Eb for Standard.ly
+refrain
+d''
+fis'''
 
 Ain't Nobody Here but Us Chickens - Ly - F to G for Bb for Standard.ly
+refrain
+g'
+b''
 
 Ain't Nothin' Like Christmas - Ly - G Alto Voice.ly
 refrain
@@ -1388,6 +1413,14 @@ refrain
 g
 b'
 
+Any Time - Ly - E Standard.ly
+intro
+e'
+e''
+refrain
+b
+dis''
+
 Any Time - Ly - F Bass for Standard.ly
 intro
 f
@@ -1654,6 +1687,11 @@ At Sundown - Ly - F Bass for Standard.ly
 refrain
 d
 e'
+
+At Sundown - Ly - F Simple Chords.ly
+refrain
+d'
+e''
 
 At Sundown - Ly - F Standard.ly
 refrain
@@ -3441,6 +3479,36 @@ refrain
 d'
 e''
 
+Bring It on Down to My House - Ly - A Standard.ly
+refrain
+a'
+cis'''
+
+Bring It on Down to My House - Ly - D Bass for Standard.ly
+refrain
+d
+fis'
+
+Bring It on Down to My House - Ly - D Standard.ly
+refrain
+d'
+fis''
+
+Bring It on Down to My House - Ly - D to B for Eb for Standard.ly
+refrain
+b
+dis''
+
+Bring It on Down to My House - Ly - D to E for Bb for Standard.ly
+refrain
+e'
+gis''
+
+Bring It on Down to My House - Ly - G Standard.ly
+refrain
+g'
+b''
+
 Broadway - Ly - C Alto Voice.ly
 refrain
 g
@@ -3721,6 +3789,11 @@ refrain
 bes
 d''
 
+C'est Si Bon - Ly - E Alto Voice.ly
+refrain
+g
+b'
+
 C'est Si Bon - Ly - Eb Alto Voice English.ly
 refrain
 ges
@@ -3730,6 +3803,16 @@ C'est Si Bon - Ly - Eb Alto Voice.ly
 refrain
 ges
 bes'
+
+C'est Si Bon - Ly - F Bass for Standard.ly
+refrain
+aes,
+c'
+
+C'est Si Bon - Ly - F Standard.ly
+refrain
+aes
+c''
 
 C'est Si Bon - Ly - G Standard.ly
 refrain
@@ -5423,6 +5506,21 @@ refrain
 d'
 e''
 
+Deed I Do - Ly - F Alto Voice.ly
+refrain
+f
+g'
+
+Deed I Do - Ly - F Bass for Standard.ly
+refrain
+f,
+g
+
+Deed I Do - Ly - F Standard.ly
+refrain
+f'
+g''
+
 Deed I Do - Ly - G Alto Voice.ly
 refrain
 g
@@ -5462,6 +5560,11 @@ Deep in a Dream - Ly - G Alto Voice.ly
 refrain
 fis
 bes'
+
+Deep Purple - Ly - A Alto Voice.ly
+refrain
+e
+b'
 
 Deep Purple - Ly - Bb Alto Voice.ly
 refrain
@@ -9981,6 +10084,26 @@ refrain
 d'
 f''
 
+I Hear You Talkin' - Ly - C Bass for Standard.ly
+refrain
+g,
+g
+
+I Hear You Talkin' - Ly - C Standard.ly
+refrain
+g'
+g''
+
+I Hear You Talkin' - Ly - C to A for Eb for Standard.ly
+refrain
+e'
+e''
+
+I Hear You Talkin' - Ly - C to D for Bb for Standard.ly
+refrain
+a'
+a''
+
 I Just Found Out About Love - Ly - Ab Bass for Standard.ly
 refrain
 bes,
@@ -13059,6 +13182,21 @@ refrain
 e,
 gis
 
+Jambalaya - Ly - F Alto Voice.ly
+refrain
+f
+a'
+
+Jambalaya - Ly - F Bass for Standard.ly
+refrain
+f,
+a
+
+Jambalaya - Ly - F Standard.ly
+refrain
+f'
+a''
+
 Jazz Blues - Ly - A Standard.ly
 
 Jazz Blues - Ly - Ab Standard.ly
@@ -13410,57 +13548,57 @@ a'
 
 Just My Kind - Ly - A Alto Voice.ly
 refrain
-cis
+fis
 b'
 
 Just My Kind - Ly - Ab Bass for Standard.ly
 refrain
-c,
+f,
 bes
 
 Just My Kind - Ly - Ab Standard.ly
 refrain
-c'
+f'
 bes''
 
 Just My Kind - Ly - Ab to Bb for Bb High for Standard.ly
 refrain
-d'
+g'
 c'''
 
 Just My Kind - Ly - Ab to Bb for Bb Low for Standard.ly
 refrain
-d
+g
 c''
 
 Just My Kind - Ly - Ab to F for Eb for Standard.ly
 refrain
-a
+d'
 g''
 
 Just My Kind - Ly - Bb Alto Voice.ly
 refrain
-d
+g
 c''
 
 Just My Kind - Ly - Bb Bass for Alto Voice.ly
 refrain
-d,
+g,
 c'
 
 Just My Kind - Ly - Bb to C for Bb High for Alto Voice.ly
 refrain
-e'
+a'
 d'''
 
 Just My Kind - Ly - Bb to C for Bb Low for Alto Voice.ly
 refrain
-e
+a
 d''
 
 Just My Kind - Ly - G Alto Voice.ly
 refrain
-b,
+e
 a'
 
 Just One of Those Things - Ly - Bb Alto Voice.ly
@@ -13587,6 +13725,36 @@ Kansas City Kitty - Ly - G to E for Eb for Standard.ly
 refrain
 b
 cis''
+
+Keepin' Out of Mischief Now - Ly - C Bass for Standard.ly
+refrain
+d
+e'
+
+Keepin' Out of Mischief Now - Ly - C Standard.ly
+refrain
+d'
+e''
+
+Keepin' Out of Mischief Now - Ly - C to A for Eb for Standard.ly
+refrain
+b
+cis''
+
+Keepin' Out of Mischief Now - Ly - C to D for Bb for Standard.ly
+refrain
+e'
+fis''
+
+Keepin' Out of Mischief Now - Ly - Eb Alto Voice.ly
+refrain
+f'
+g''
+
+Keepin' Out of Mischief Now - Ly - G Standard.ly
+refrain
+a
+b'
 
 Killer Joe - Ly - C Bass for Standard.ly
 intro
@@ -15135,6 +15303,16 @@ e''
 refrain
 a'
 c'''
+
+Lullaby of Birdland - Ly - Bb Baritone Voice.ly
+refrain
+d'
+f''
+
+Lullaby of Birdland - Ly - Bb Bass for Baritone Voice.ly
+refrain
+d
+f'
 
 Lullaby of Birdland - Ly - C Alto Voice.ly
 intro
@@ -19108,6 +19286,31 @@ f'
 
 Route 66 - Ly - G Guitar Solo for Standard.ly
 
+Rubber Duckie - Ly - Bb Bass for Standard.ly
+refrain
+c
+d'
+
+Rubber Duckie - Ly - Bb Standard.ly
+refrain
+c'
+d''
+
+Rubber Duckie - Ly - Bb to C for Bb for Standard.ly
+refrain
+d'
+e''
+
+Rubber Duckie - Ly - Bb to G for Eb for Standard.ly
+refrain
+a'
+b''
+
+Rubber Duckie - Ly - C Standard.ly
+refrain
+d'
+e''
+
 Ruby, My Dear - Ly - C Bass for Standard.ly
 refrain
 f,
@@ -20718,6 +20921,46 @@ refrain
 cis'
 f''
 
+South - Ly - Eb Bass for Standard.ly
+verse
+cis
+c'
+refrain
+c
+ees'
+
+South - Ly - Eb Standard.ly
+verse
+cis'
+c''
+refrain
+c'
+ees''
+
+South - Ly - Eb to C for Eb for Standard.ly
+verse
+ais'
+a''
+refrain
+a'
+c'''
+
+South - Ly - Eb to F for Bb for Standard.ly
+verse
+dis'
+d''
+refrain
+d'
+f''
+
+South - Ly - G Standard.ly
+verse
+f'
+e''
+refrain
+e'
+g''
+
 Speak Low - Ly - Bb Alto Voice.ly
 refrain
 f
@@ -21760,6 +22003,21 @@ b
 b'
 
 Summertime - Ly - Em Bass for Alto Voice.ly
+refrain
+b,
+b
+
+Summertime - Ly - Em Colorado Chords.ly
+refrain
+b,
+b
+
+Summertime - Ly - Em Gil Evans Chords.ly
+refrain
+b,
+b
+
+Summertime - Ly - Em Simple Chords.ly
 refrain
 b,
 b
@@ -22963,6 +23221,11 @@ refrain
 a
 a''
 
+The Jitterbug Waltz - Ly - F Standard.ly
+refrain
+a
+a''
+
 The Lady Is a Tramp - Ly - C Bass for Standard.ly
 refrain
 c
@@ -23307,6 +23570,16 @@ The Music Goes Round Ella - Ly - F to G for Bb Low for Alto Voice.ly
 refrain
 g
 b'
+
+The Nearness of You - Ly - Ab Alto Voice.ly
+refrain
+ees
+f'
+
+The Nearness of You - Ly - Bb Alto Voice.ly
+refrain
+f
+g'
 
 The Nearness of You - Ly - C Alto Voice.ly
 refrain
@@ -23791,6 +24064,11 @@ The World Is Waiting for the Sunrise 1919 - Ly - Eb Alto Voice.ly
 refrain
 f
 g'
+
+The World Is Waiting for the Sunrise 1919 - Ly - F Alto Voice.ly
+refrain
+g
+a'
 
 The World Is Waiting for the Sunrise Firehouse - Ly - Bb Bass for Standard.ly
 refrain
@@ -24732,6 +25010,11 @@ Triste - Ly - A Baritone Voice.ly
 refrain
 gis
 c''
+
+Triste - Ly - A Bass for Baritone Voice.ly
+refrain
+gis,
+c'
 
 Triste - Ly - Bb Bass for Standard.ly
 refrain

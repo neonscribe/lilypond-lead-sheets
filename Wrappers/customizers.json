@@ -1,5 +1,12 @@
 [
 {
+    "choices": {
+        "alternateChords": [
+            "ireal",
+            "hlrb"
+        ]
+    }
+},{
     "toggles": [
         "noIntro"
     ]
@@ -678,6 +685,15 @@
         "singerGender": [
             "male",
             "female"
+        ]
+    }
+},{
+    "choices": {
+        "alternateChords": [
+            "hlrb",
+            "dfb",
+            "henderson",
+            "firehouse"
         ]
     }
 },{
