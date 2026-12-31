@@ -4,7 +4,7 @@
 
 \include "english.ly"
 
-subtitle = "Standard Key"
+subtitle = "Eddy Arnold Key"
 whatKey = f
 whatClef = "treble"
 

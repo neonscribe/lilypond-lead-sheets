@@ -1,5 +1,7 @@
 %% -*- Mode: LilyPond -*-
 
+\version "2.26.0"
+
 \pointAndClickOff
 
 inBook = #(and (defined? 'inBook) inBook)
@@ -79,5 +81,3 @@ codaLeadingEighth = ##f
 \include "trill.ily"
 \include "bar-lines.ily"
 \include "chord-slash.ily"
-
-\version "2.26.0"

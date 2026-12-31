@@ -2,7 +2,7 @@
 
 \include "english.ly"
 
-subtitle = "Abbey Lincoln, Norah Jones, Laufey Key"
+subtitle = "Jo Stafford, Abbey Lincoln, Patti Page, Norah Jones, Laufey Key"
 whatKey = c
 whatClef = "lowtreble"
 

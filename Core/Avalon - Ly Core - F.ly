@@ -76,7 +76,7 @@ refrainMelody = \relative f' {
 
   \partial 2 c2 |
 
-  \sectNoBreak "A1"
+  \sectNoBreak "A"
 
   g'2 a2 | bf2 c2 | bf4 a4 g2~ | g2 c,2 |
   \xBreak
@@ -88,13 +88,13 @@ refrainMelody = \relative f' {
   \xBreak
   a'1~ | a2 d,2 | a'1~ | a2 d,2 |
 
-  \sect "A2"
+  \sect "C"
 
   a'2 bf2 | c2 d2 | c4 bf4 a2~ | a2 d,2 |
   \xBreak
   g1~ | g2 a2 bf1~ | bf2 d,2 |
 
-  \sect "C"
+  \sect "D"
 
   c2 f2 | a2 c2 | e4 d4 e2~ | e2 d2 |
   \xBreak

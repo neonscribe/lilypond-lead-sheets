@@ -4,8 +4,8 @@
 
 \include "english.ly"
 
-subtitle = "Bass for Standard Key"
+subtitle = "Bass for Alternate Key"
 whatKey = f,
 whatClef = "bass"
 
-\include "../Core/Ain't Nobody Here but Us Chickens - Ly Core - F.ly"
+\include "../Core/Ain't Nobody Here but Us Chickens - Ly Core - C.ly"

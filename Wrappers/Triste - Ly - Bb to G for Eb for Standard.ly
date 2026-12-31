@@ -2,7 +2,7 @@
 
 \include "english.ly"
 
-subtitle = "Eb for Standard Key"
+subtitle = "Eb for Jazz Standard Key"
 whatKey = g'
 whatClef = "treble"
 

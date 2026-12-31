@@ -61,6 +61,11 @@
 
 {
     "option": "alternateChords",
+    "name": "henderson",
+    "description": "Luther Henderson Chords" },
+
+{
+    "option": "alternateChords",
     "name": "ray",
     "description": "Ray Charles Chords" },
 

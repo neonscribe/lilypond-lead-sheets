@@ -21,7 +21,7 @@ Son of a gun, we'll have big fun on the bay -- ou. __
 
 Jam -- ba -- la -- ya and a craw -- fish pie and fi -- lé gum -- bo, __
 'cause to -- night I'm gon -- na see my ma cher a -- mi -- o. __
-Pick gui -- tar, fill fruit jar and by gay -- o. __
+Pick gui -- tar, fill fruit jar and be gay -- o. __
 Son of a gun, we'll have big fun on the bay -- ou. __
 }
 

@@ -4,8 +4,8 @@
 
 \include "english.ly"
 
-subtitle = "Standard Key"
+subtitle = "Alternate Key"
 whatKey = f
 whatClef = "treble"
 
-\include "../Core/Ain't Nobody Here but Us Chickens - Ly Core - F.ly"
+\include "../Core/Ain't Nobody Here but Us Chickens - Ly Core - C.ly"

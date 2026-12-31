@@ -2,7 +2,7 @@
 
 \include "english.ly"
 
-subtitle = "Frank Sinatra Key"
+subtitle = "Jobim Original, Frank Sinatra Key"
 whatKey = a
 whatClef = "treble"
 

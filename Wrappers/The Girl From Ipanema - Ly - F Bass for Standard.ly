@@ -8,4 +8,6 @@ subtitle = "Bass for Standard Key"
 whatKey = f,
 whatClef = "bass"
 
+noChordDiagrams = ##t
+
 \include "../Core/The Girl From Ipanema - Ly Core - F.ly"

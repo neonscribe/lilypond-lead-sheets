@@ -232,6 +232,8 @@ def book_to_ly_to_pdf(*arguments):
     os.rename(pdf_filename, temp_pdf_filename)
 
     writer = pypdf.PdfWriter(clone_from=temp_pdf_filename)
+    
+    writer.root_object.pop("/Outlines", None)
 
     for bookmark, page in zip(bookmarks, adjusted_page_numbers):
         writer.add_outline_item(title=bookmark, page_number=(page - 1))

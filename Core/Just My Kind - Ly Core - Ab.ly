@@ -58,13 +58,13 @@ refrainMelody = \relative f' {
   \time 4/4
   \key \refrainKey \major
   \clef \whatClef
-  \tempoFour "Slow to Medium Swing" 0
+  \tempoFour "Slow to Medium Swing" 110
 
-  \partial 8 c8~ |
+  \partial 8 c'8~ |
 
   \sectNoBreak "A1"
 
-  c'4 df8 b8 c8 af4 f8 | c'8 c4 bf4. ef8 c8~ |
+  c4 df8 b8 c8 af4 f8 | c'8 c4 bf4. ef8 c8~ |
   c4 af8 f4. df'8 bf~ | bf2. r8 c8 |
   \xBreak
   bf4 b8 c2 af8 | g4 af8 f8~ f4. c'8 |
