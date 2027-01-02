@@ -72,7 +72,10 @@ refrainMelody = \relative f' {
   \ambitusOn
   b1\fermata |
 
-  \sect "Verse"
+  \bar ".|:-||"
+  \repeat volta 2 {
+
+  \sectNoBar "Verse"
 
   d8 b8 d8 d8 b4 fs4 | b8 b8 b8 fs8~ fs4 r8 fs8 |
   d'4 b4 b4 fs8 fs8 | b8 b8 b8 fs8~ fs4 r4 |
@@ -92,7 +95,8 @@ refrainMelody = \relative f' {
   \ambitusOn
 
   b2~ b4. b8 |
-  \bar "|."
+  }
+  \bar ":|."
 
   \xxPageBreak
 

@@ -5,7 +5,7 @@
 \include "english.ly"
 
 subtitle = "Bass for Alto Voice Key"
-whatKey = g,
+whatKey = g,,
 whatClef = "bass"
 
 \include "../Core/Can't We Be Friends - Ly Core - F.ly"

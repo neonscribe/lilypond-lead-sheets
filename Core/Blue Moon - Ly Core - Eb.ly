@@ -64,7 +64,7 @@ refrainHLChords = \chordmode {
   af2:m7 df2:7 gf1:maj7 bf2/f f2:7 f2:m7/bf bf2:7
 
   ef2:maj7 c2:m7 f2:m7 bf2:7 ef2:maj7 c2:m7 f2:m7 bf2:7
-  g4:sus7 df4:9.11+ c2:7.9- f2:m7 f2:m7/bf ef2:6 af2/ef ef2:6
+  g4:sus7 \chordSlash 1 df4:9.11+ c4:7.9- f2:m7 f2:m7/bf ef2:6 af2/ef ef2:6
   \chordOpenParen{ f4:m7 }
   \chordCloseParen{ bf4:7 }
 }

@@ -73,9 +73,10 @@ refrainMelody = \relative f' {
   \clef \whatClef
 
   \partial 2 c'8 cs4 d8~ |
-  \bar "||"
+  \bar ".|:-||"
+  \repeat volta 2 {
 
-  \sectNoBreak "A"
+  \sectNoBarNoBreak "A"
 
   d1~ | d8 a4. a8 d,4. | a'2 g2 | r2 fs8 g4 c8~ |
   c1~ | c8 c4. d8 c4. | a1 | r2 cs,8 d4 f8~ |
@@ -92,8 +93,8 @@ refrainMelody = \relative f' {
   \startParenthesis \parenthesize
   c'8  cs4
   \endParenthesis \parenthesize d8\laissezVibrer |
-
-  \bar "|."
+  }
+  \bar ":|."
 }
 
 afterText =

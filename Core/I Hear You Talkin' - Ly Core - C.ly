@@ -94,7 +94,7 @@ refrainKey = c
 whatKey = #(or whatKey refrainKey)
 
 refrainMelody = \relative e'' {
-  \clef "treble" \numericTimeSignature \time 4/4 \key c \major \transposition
+  \clef \whatClef \numericTimeSignature \time 4/4 \key c \major \transposition
   bes \partial 4. \tweak direction #UP \tempo \markup \normal-text \concat {
     \normal-text \smaller { \fontsize #-2 \rhythm { 4 } \char ##x2009 = \char
       ##x2009 120 } } \D e8 [ ^\markup \fontsize #-0.115 \bold Swing \D e8 \D g8
